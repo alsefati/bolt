@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-white text-ink-900 antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Offset anchor targets so section headings aren't hidden behind the sticky nav */
+section[id] {
+  scroll-margin-top: 5rem;
+}
+
+::selection {
+  background-color: #6366f1;
+  color: #fff;
+}
+
+/* Subtle grain/gradient helper for the hero */
+.hero-gradient {
+  background:
+    radial-gradient(1200px 600px at 70% -10%, rgba(99, 102, 241, 0.35), transparent 60%),
+    radial-gradient(900px 500px at 10% 20%, rgba(79, 70, 229, 0.18), transparent 55%),
+    linear-gradient(180deg, #0b0f1a 0%, #070a12 60%, #05070d 100%);
+}
