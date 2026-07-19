@@ -1,6 +1,6 @@
-# The AI-Ready CMO — Landing Page
+# The AI-Native CMO — Landing Page
 
-A production-quality marketing landing page for the book **The AI-Ready CMO: A Guide for Marketing Leaders in the Post-AI World** by **Al Sefati**. The page sells the reader on the book and captures emails for a launch waitlist.
+A production-quality marketing landing page for the book **The AI-Native CMO: A Guide for Marketing Leaders in the Post-AI World** by **Al Sefati**. The page sells the reader on the book and captures emails for a launch waitlist.
 
 Built with **Next.js 14 (App Router)**, **TypeScript**, and **Tailwind CSS v3**.
 
