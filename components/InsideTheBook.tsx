@@ -11,7 +11,7 @@ const chapters = [
   },
   {
     n: "03",
-    title: "Designing the AI-Ready Org",
+    title: "Designing the AI-Native Org",
     teaser: "Roles, workflows, and decision rights for teams where humans and AI work side by side.",
   },
   {
@@ -47,7 +47,7 @@ const chapters = [
   {
     n: "10",
     title: "The First 90 Days",
-    teaser: "A concrete roadmap to make your marketing organization AI-ready — starting now.",
+    teaser: "A concrete roadmap to make your marketing organization AI-native — starting now.",
   },
 ];
 

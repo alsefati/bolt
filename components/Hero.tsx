@@ -19,7 +19,7 @@ export default function Hero() {
           </h1>
 
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/70">
-            The AI-Ready CMO is the definitive guide for marketing leaders who
+            The AI-Native CMO is the definitive guide for marketing leaders who
             want to <em className="not-italic text-white">lead</em> — not just
             survive — in a world reshaped by AI. Build the org, the engine, and
             the mandate for what comes next.

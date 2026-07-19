@@ -13,7 +13,7 @@ export default function WaitlistCTA() {
               Lead the shift. Don&apos;t chase it.
             </h2>
             <p className="mt-4 text-lg text-white/70">
-              Join the waitlist and be first to get The AI-Ready CMO at launch —
+              Join the waitlist and be first to get The AI-Native CMO at launch —
               plus early excerpts and updates along the way.
             </p>
 

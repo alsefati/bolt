@@ -16,18 +16,18 @@ const fraunces = Fraunces({
   weight: ["400", "500", "600", "700"],
 });
 
-const siteUrl = "https://the-ai-ready-cmo.example.com";
+const siteUrl = "https://the-ai-native-cmo.example.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "The AI-Ready CMO — A Guide for Marketing Leaders in the Post-AI World",
+  title: "The AI-Native CMO — A Guide for Marketing Leaders in the Post-AI World",
   description:
     "The definitive playbook for CMOs and marketing leaders who want to lead — not just survive — in a world reshaped by AI. Join the waitlist.",
   keywords: [
     "AI marketing",
     "CMO",
     "marketing leadership",
-    "AI-ready marketing",
+    "AI-native marketing",
     "Al Sefati",
     "post-AI marketing",
   ],
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
     type: "website",
     url: siteUrl,
     title:
-      "The AI-Ready CMO — A Guide for Marketing Leaders in the Post-AI World",
+      "The AI-Native CMO — A Guide for Marketing Leaders in the Post-AI World",
     description:
       "The definitive playbook for CMOs and marketing leaders who want to lead — not just survive — in a world reshaped by AI.",
-    siteName: "The AI-Ready CMO",
+    siteName: "The AI-Native CMO",
   },
   twitter: {
     card: "summary_large_image",
-    title: "The AI-Ready CMO",
+    title: "The AI-Native CMO",
     description:
       "The definitive playbook for marketing leaders in the post-AI world. Join the waitlist.",
   },

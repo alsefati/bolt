@@ -25,7 +25,7 @@ export default function BookCover() {
               <h3 className="mt-6 font-serif text-3xl font-semibold leading-[1.05] text-white sm:text-4xl">
                 The
                 <br />
-                AI-Ready
+                AI-Native
                 <br />
                 CMO
               </h3>
