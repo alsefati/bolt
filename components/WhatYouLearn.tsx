@@ -10,7 +10,7 @@ import {
 const features = [
   {
     icon: Building2,
-    title: "Build an AI-ready marketing org",
+    title: "Build an AI-native marketing org",
     body: "Design roles, workflows, and decision rights so your team ships faster with AI — without losing craft, accountability, or brand.",
   },
   {

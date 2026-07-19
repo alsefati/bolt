@@ -19,7 +19,7 @@ export default function Nav() {
           <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-brand-500 font-sans text-sm font-bold text-white">
             A
           </span>
-          <span className="hidden sm:inline">The AI-Ready CMO</span>
+          <span className="hidden sm:inline">The AI-Native CMO</span>
         </Link>
 
         <div className="hidden items-center gap-7 md:flex">

@@ -46,7 +46,7 @@ export default function AboutAuthor() {
                 how to protect the brand while moving faster than ever.
               </p>
               <p>
-                The AI-Ready CMO distills that experience into a practical guide
+                The AI-Native CMO distills that experience into a practical guide
                 for the leaders defining marketing&apos;s next decade.
               </p>
             </div>

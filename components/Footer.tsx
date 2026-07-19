@@ -7,7 +7,7 @@ export default function Footer() {
         <div className="flex flex-col justify-between gap-10 md:flex-row">
           <div className="max-w-sm">
             <p className="font-serif text-xl font-semibold text-white">
-              The AI-Ready CMO
+              The AI-Native CMO
             </p>
             <p className="mt-2 text-sm text-white/50">
               A Guide for Marketing Leaders in the Post-AI World
